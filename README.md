@@ -1,23 +1,3 @@
-
-### AI-Powered Email Classification & Routing Platform
-
-**Python, FastAPI, Streamlit, OpenAI API, REST APIs, JSON**
-
-* Architected and developed an AI-powered email routing platform that automatically classifies inbound emails and directs them to the appropriate business function.
-* Built a production-style REST API using FastAPI to process email content and provide real-time routing decisions.
-* Integrated OpenAI GPT models to perform natural language understanding and intent classification across multiple business domains.
-* Designed intelligent decision-making workflows to route emails into Sales, Customer Support, Technical Support, Billing & Finance, HR, and General Inquiry queues.
-* Implemented structured JSON-based outputs containing department assignment, confidence scores, and routing rationale to support downstream automation.
-* Developed an interactive Streamlit frontend enabling business users to submit email content and visualize AI classification results.
-* Built robust exception handling and API response validation to ensure reliable processing of AI-generated outputs.
-* Demonstrated practical application of Large Language Models (LLMs) for business process automation, intelligent triage, and workflow optimization.
-* Reduced manual effort associated with email categorization and improved response routing accuracy through AI-driven automation.
-
----
-
-# GitHub README.md
-
-```markdown
 # AI-Powered Email Routing System
 
 ## Overview
